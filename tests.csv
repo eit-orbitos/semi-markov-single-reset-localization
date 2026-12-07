@@ -1,0 +1,15 @@
+case,result,detail
+two-level reconstruction,PASS,"['2/3', '4/3', '0']"
+collinear calibrated separation,PASS,"distance=1/8, witness=(1,3/2)"
+closed-boundary collision,PASS,"common observation=7/16, E=1/16"
+just below boundary,PASS,E=63/1024
+wide-calibration counterexample,PASS,"[1,2] restores exact overlap"
+unreachable and impossible readings,PASS,zero row and empty candidate set
+singular intervention,PASS,u=1=c refused
+routing-change false positive,PASS,b=0 everywhere; apparent B_hub=1/2
+star exact exhaustive optimum,PASS,"64 subsets; hub + leaves 2,4,6; minimum of three additional leaves"
+exact versus independent linear program,PASS,90 comparisons; maximum absolute discrepancy 2.22e-16
+sharp contrast error,PASS,max signed error=1/25
+zero-error inconsistent raw contrast,PASS,no label accepted
+amplitude-cap threshold sweep,PASS,25 exact closed-segment distances
+fixed routing matrix uncertainty,PASS,actual=16/185; sufficient bound=1/7

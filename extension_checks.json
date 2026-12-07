@@ -1,0 +1,27 @@
+{
+  "shortest_distance_all_source_candidate_pairs": 2,
+  "columns": [
+    [
+      "1/2",
+      "1/4"
+    ],
+    [
+      "1/4",
+      "1/2"
+    ]
+  ],
+  "pair_distance": "1/4",
+  "null_distance": "1/2",
+  "active_radius": "3/32",
+  "null_radius": "7/64",
+  "closed_boundary_collision": [
+    "1/2",
+    "1/2",
+    "1/2"
+  ],
+  "splitting_counterexample": [
+    "1/2",
+    "1/2"
+  ],
+  "exponential_bernstein_control": "11/50"
+}
